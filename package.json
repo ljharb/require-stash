@@ -1,6 +1,6 @@
 {
 	"name": "require-stash",
-	"version": "0.0.0",
+	"version": "1.0.0",
 	"description": "Evict a module from `require.cache` so the next `require` re-evaluates it fresh, with a `restore` to put the original back",
 	"main": "index.js",
 	"types": "index.d.ts",
